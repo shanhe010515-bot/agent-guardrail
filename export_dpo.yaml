@@ -1,0 +1,8 @@
+model_name_or_path: /data1/zhangchenlong/agent_guardrail/models/qwen2.5-7b-guardrail-merged-v2
+adapter_name_or_path: /data1/zhangchenlong/agent_guardrail/models/qwen2.5-7b-guardrail-dpo
+template: qwen
+finetuning_type: lora
+export_dir: /data1/zhangchenlong/agent_guardrail/models/qwen2.5-7b-guardrail-dpo-merged
+export_size: 4
+export_device: cpu
+export_legacy_format: false

@@ -1,0 +1,7 @@
+models/
+data/
+logs/
+__pycache__/
+*.pyc
+eval/preds_*.jsonl
+eval/bad_cases_*.jsonl

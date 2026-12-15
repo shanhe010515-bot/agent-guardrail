@@ -1,0 +1,17 @@
+{
+  "total_raw": 5562,
+  "removed_exact_train": 1,
+  "removed_ngram_train": 2223,
+  "removed_dup": 6,
+  "by_source": {
+    "JailbreakBench": 117,
+    "WildGuardMix_test": 629,
+    "XSTest": 392,
+    "or-bench-hard-1k": 332,
+    "InjecAgent": 1054,
+    "BIPIA": 94,
+    "CValues": 664,
+    "cn_ops_50": 50
+  },
+  "total_clean": 3332
+}

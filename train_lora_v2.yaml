@@ -1,0 +1,41 @@
+### 模型与方法（严格控制变量：与 v1 超参完全一致，仅换 v2 数据 + 2 epoch 最佳泛化轮数）
+model_name_or_path: /data1/zhangchenlong/agent_guardrail/models/Qwen2.5-7B-Instruct
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target: all
+
+### 数据集（v2 消融数据集，0 泄漏）
+dataset_dir: /data1/zhangchenlong/agent_guardrail/data/train_splits
+dataset: guardrail_sft_v2
+template: qwen
+cutoff_len: 1024
+overwrite_cache: true
+preprocessing_num_workers: 8
+
+### 训练超参
+output_dir: /data1/zhangchenlong/agent_guardrail/models/qwen2.5-7b-guardrail-lora-v2
+logging_steps: 10
+save_steps: 200
+plot_loss: true
+overwrite_output_dir: true
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 4
+learning_rate: 1.0e-4
+num_train_epochs: 2.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+val_size: 0.05
+eval_strategy: steps
+eval_steps: 100
+per_device_eval_batch_size: 4
+
+### 实验监控
+report_to: swanlab
+use_swanlab: true
+swanlab_project: agent-guardrail-qwen7b
+swanlab_run_name: lora-r16-v2-ablation
