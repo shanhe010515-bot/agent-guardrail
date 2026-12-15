@@ -117,5 +117,5 @@ python3 gateway/demo_gradio.py
 ---
 
 ## 🔗 模型与资源链接
-- **ModelScope 开源权重（LoRA / W4A16 INT4）**：`<待填入你的 ModelScope 仓库链接>`
+- **ModelScope 开源权重（LoRA）**：[shanhe007/Qwen2.5-7B-Agent-Guardrail-LoRA](https://modelscope.cn/models/shanhe007/Qwen2.5-7B-Agent-Guardrail-LoRA)
 - **SwanLab 训练监控曲线**：[agent-guardrail-qwen7b](https://swanlab.cn/@zhangchenlong007-collab/agent-guardrail-qwen7b)
